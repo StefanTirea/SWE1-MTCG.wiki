@@ -4,5 +4,5 @@
   * Use Plugin or define all dependencies right
 * Gradle Settings (Use IntelliJ)
 * Github Actions
-  ** build locally but not on GH Actions
-  ** Updated Gradle to 6.7 (Support for Java 15)
+  * build locally but not on GH Actions
+  * Updated Gradle to 6.7 (Support for Java 15)
