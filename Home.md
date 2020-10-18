@@ -6,3 +6,7 @@
 ## Testing Resources
 
 * [JUnit 5 Documentation](https://junit.org/junit5/docs/5.3.0/user-guide/index.pdf)
+
+## Initial Architecture Design
+
+![Card_Game](https://user-images.githubusercontent.com/19685364/96375016-c0007280-1176-11eb-80d7-92f8da73042e.png)
