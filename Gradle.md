@@ -4,6 +4,7 @@
   * did not really work for the test task
 * Lombok & Gradle
   * Use Plugin or define all dependencies right
+  * https://projectlombok.org/setup/gradle
 * Gradle Settings (Use IntelliJ)
 * Github Actions
   * build locally but not on GH Actions
