@@ -1,0 +1,1 @@
+* [First Request Handler approach](https://github.com/StefanTirea/SWE1-MTCG/blob/a68bd74e01c79a12bfb1f06606da2592b4afd3b6/src/main/java/server/service/RequestHandlers.java)
