@@ -5,3 +5,9 @@
   * Solution: Put in `null` as a placeholder and after the the PreFilter insert the Authentication Object if available
 
 ## Others
+
+* I implemented a Connection Pooling system and injecting this into every Repository
+* Connections were set to autocommit off
+* The queries are commited / rollback after the HTTP request
+* Problem: I fetched a new Connection after **every** SQL query => commit / rollback works only with one Connection
+* Solution: Moved the Connection Handling to the HTTP Server `FilterManager` class. Every Http request | One Connection | One commit / rollback. Sharing Connection through ThreadLocal.
