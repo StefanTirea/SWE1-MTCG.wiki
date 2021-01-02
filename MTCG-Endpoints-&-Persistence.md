@@ -4,6 +4,11 @@
   * Problem: The user gets injected during the PreFilter chain
   * Solution: Put in `null` as a placeholder and after the the PreFilter insert the Authentication Object if available
 
+* Jackson could not find  NonArgConstructor
+  * Very strange problem with Jackson & Lombok when using `@Data` and `@Builder` to serialize a Json string
+  * Problem: Jackson could find constructor to initialize the object
+  * Solution: added configuration in `lombok.conf`
+
 ## Others
 
 * Handling Connections
