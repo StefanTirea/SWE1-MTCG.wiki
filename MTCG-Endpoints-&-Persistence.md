@@ -10,5 +10,5 @@
   * I implemented a Connection Pooling system and injecting this into every Repository
   * Connections were set to autocommit off
   * The queries are commited / rollback after the HTTP request
-  * Problem: I fetched a new Connection after **every** SQL query => commit / rollback works only with one Connection
+  * Problem: I fetched a new Connection after **every** SQL query => commit / rollback makes only sense with one Connection
   * Solution: Moved the Connection Handling to the HTTP Server `FilterManager` class. Every Http request | One Connection | One commit / rollback. Sharing Connection through ThreadLocal.
