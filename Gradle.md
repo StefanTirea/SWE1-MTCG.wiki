@@ -1,6 +1,13 @@
 ## Presentation
 
-???
+* Can be used as Build Tool for many languages: https://gradle.org/guides/#getting-started
+* Creating custom task / scripts with Groovy / Kotlin is very easy to use & very powerful
+* Running Tasks in parallel => https://stackoverflow.com/questions/23805915/run-parallel-test-task-using-gradle
+  * Faster than others because of incremental builds
+* Adoption rate increases (Android, Spring & many other open source projects)
+* Performance tuning with website => https://docs.gradle.org/nightly/userguide/performance.html
+* https://gradle.org/maven-vs-gradle/
+
 
 ## Gradle Pitfalls
 
